@@ -82,7 +82,7 @@ button a {
 }
 
 #firstImg {
-    width: 520px;
+    width: 500px;
     height: 237px;
     background-color: #6b7280;
 }
@@ -192,6 +192,7 @@ footer {
     }
 
     .section1 {
+        flex-wrap: wrap;
         flex-direction: column;
         text-align: center;
         padding: 60px 20px;
